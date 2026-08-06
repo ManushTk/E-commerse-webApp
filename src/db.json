@@ -59,6 +59,16 @@
       "category": "smartphones",
       "brand": "Apple",
       "id": "97nMyDgzaWE"
+    },
+    {
+      "productId": 8,
+      "title": "Dior J'adore",
+      "price": 89.99,
+      "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+      "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
+      "category": "fragrances",
+      "brand": "Dior",
+      "id": "BTautPspq5M"
     }
   ],
   "user": [
@@ -70,6 +80,12 @@
       "email": "user@gmail.com",
       "password": "useruser",
       "id": "8Ql86Q-Fj64"
+    },
+    {
+      "name": "Manush TK",
+      "email": "tkmanush1@gmail.com",
+      "password": "adminmanush",
+      "id": "a_u16gVqufs"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
